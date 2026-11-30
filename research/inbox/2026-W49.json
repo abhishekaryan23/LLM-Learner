@@ -1,0 +1,1142 @@
+{
+ "generated": "2026-11-30",
+ "items": [
+  {
+   "title": "SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation",
+   "summary": "We introduce SANA-Video 2.5, a 16B model that generates 5-15 s 768p videos with synchronised sound in seconds on a single GPU. Linear attention keeps a fixed-size state at any length, suiting long-horizon generation. SANA-Video 2.5 scales the hybrid linear-attention backbone of SANA-Video 2.0 to 16B parameters and 15 s clips with sound. Core designs include: (1) Parallel audio stream: a 2B audio stream exchanges information with every layer of a 14B hybrid video model through time-aligned cross-attention. (2) Staged pre-training: audio is bootstrapped beside the frozen, LoRA-adapted video weig",
+   "url": "https://arxiv.org/abs/2611.37711",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "ar",
+    "m1",
+    "m2",
+    "m3",
+    "vd"
+   ],
+   "matched": [
+    "attention",
+    "audio",
+    "linear attention",
+    "lora",
+    "pre-training",
+    "video generation"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+   "summary": "Sight and sound provide complementary supervision on a shared time axis. Yet, audio-visual (AV) self-supervised methods commonly encode the two streams separately and align them only per clip, and few benchmarks require integrating them; we address both gaps. We introduce JEP-AV, a joint-embedding predictive architecture whose single transformer encodes video, audio, or both over a shared time axis. It predicts a teacher's assignments to learned prototypes (ProtoLoss) within and across modalities, using token-level and 500 ms chunk-level targets. Building on JEP-AV, we explore world modeling o",
+   "url": "https://arxiv.org/abs/2611.37579",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "h1",
+    "m1",
+    "p3",
+    "v1"
+   ],
+   "matched": [
+    "audio",
+    "clip",
+    "embedding",
+    "self-supervised",
+    "transformer"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation",
+   "summary": "In multimodal reasoning distillation, post-training methods such as supervised fine-tuning (SFT) enable a student vision-language model (VLM) to learn stronger reasoning capabilities from a teacher model. However, on complex figures, teacher trajectories decouple visual deduction from text termination: the teacher resolves key visual cues early in the reasoning prefix, whereas fine-grained visual ambiguities trigger repetitive self-checking in the tail until hitting the token limit. Because standard SFT selects and supervises trajectories at the endpoint, filtering by final answers (as in reje",
+   "url": "https://arxiv.org/abs/2611.37223",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m3",
+    "m5",
+    "mm",
+    "rs"
+   ],
+   "matched": [
+    "distillation",
+    "fine-tuning",
+    "multimodal",
+    "reasoning",
+    "vision-language",
+    "vlm"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+   "summary": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and costly prefix recomputation under load. We present WEAVE, a training-free approach that encodes state changes from a shared anchor and efficiently constructs these compact representations from the model's native updates. WEAVE combines shared-anchor residuals, recurrence-driven encoding from native model updates, and per",
+   "url": "https://arxiv.org/abs/2611.36893",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ar",
+    "m1",
+    "m5",
+    "p6",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "attention",
+    "kv cache",
+    "linear attention",
+    "recurrent",
+    "serving"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+   "summary": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffusion language models (DLMs) bring the same principles to text, and recent models are competitive with autoregressive ones on code and mathematical reasoning. Sparse mixture-of-experts (MoE) variants such as the LLaDA series make these models more practical, offering large-model quality at a fraction of the per-token compute. On memory-constrained GPUs such as 12 GB consumer car",
+   "url": "https://arxiv.org/abs/2611.36634",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ar",
+    "g1",
+    "m5",
+    "rs",
+    "vd"
+   ],
+   "matched": [
+    "diffusion",
+    "inference",
+    "moe",
+    "parallel decoding",
+    "reasoning",
+    "video generation"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
+   "summary": "State-of-the-art results in multimodal generation are achieved by Latent Diffusion Models (LDM), which rely on continuous representations of source media. Such representations should carry features of original data distribution, be compact enough for later computations and overall denoising predisposition (e.g. in flow matching approach). This report presents KVAE-3.0, set of tokenizers for audio/image/video domains with latent spaces possessing such properties, what is shown in series of experiments. Specifically, KVAE-Audio-Stereo is a 48 kHz VAE for general stereo audio at a 50 Hz latent ra",
+   "url": "https://arxiv.org/abs/2611.36545",
+   "date": "2026-11-26",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 11,
+   "lab": false,
+   "modules": [
+    "a1",
+    "g1",
+    "mm"
+   ],
+   "matched": [
+    "audio",
+    "diffusion",
+    "flow matching",
+    "multimodal",
+    "vae"
+   ],
+   "score": 11.1
+  },
+  {
+   "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures",
+   "summary": "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks. We show that a major source of this collapse is not a loss of knowledge but a failure to stop reasoning. When a near-2-bit reasoning model emits the end-of-thinking token (\\texttt{ }), it almost always completes its answer, and for most methods the accuracy of such responses stays close to full precision; a large share of the remaining errors (up to 47\\% for GPTQ) come from reasoning ",
+   "url": "https://arxiv.org/abs/2611.37751",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ar",
+    "m5",
+    "rs"
+   ],
+   "matched": [
+    "mixture of experts",
+    "moe",
+    "quantization",
+    "reasoning",
+    "serving"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "Recombination without composition leads to systematic limits of meta-learned neural networks for compositionality",
+   "summary": "Fodor and Pylyshyn argued that connectionist networks, lacking symbolic machinery, cannot support the structure-sensitive operations that systematic thought requires. Meta-learning for compositionality (MLC) has been offered as evidence that statistical learning alone suffices, a premise that has since been extended to human cognition and visual reasoning. We introduce a hierarchy of evidence for compositional competence, from benchmark accuracy through behavioural tests to grammar- level analysis, and evaluate MLC-trained Transformer and LSTM models. High benchmark accuracy mostly requires as",
+   "url": "https://arxiv.org/abs/2611.37618",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m4",
+    "p6",
+    "rs"
+   ],
+   "matched": [
+    "benchmark",
+    "lstm",
+    "reasoning",
+    "transformer"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "GALA-3D: Self-Supervised Global and Local Anatomical Pretraining for Label-Efficient 3D Medical Image Segmentation",
+   "summary": "Annotating three-dimensional medical images for segmentation is labour-intensive, and self-supervised pretraining on unlabelled images can reduce this burden. However, existing objectives either reconstruct voxel intensities, favouring local appearance over anatomical semantics, or rely on momentum teachers and other anti-collapse mechanisms that add training complexity. We propose GALA-3D, a teacher-free framework that extends the joint-embedding objective of LeJEPA to 3D images with two components. First, anatomy-aware multi-view sampling draws global and local views from a shared foreground",
+   "url": "https://arxiv.org/abs/2611.37515",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "m2",
+    "p3",
+    "v1"
+   ],
+   "matched": [
+    "embedding",
+    "pretraining",
+    "sampling",
+    "segmentation",
+    "self-supervised"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "TARS: Extending Reinforcement Learning Gains to the Long Tail under Limited Data for Domain-Specific Visual Recognition",
+   "summary": "Visual recognition in domain-specific applications, such as biodiversity research and agriculture, often suffers from limited and imbalanced training data. Large Vision-Language Models (LVLMs) offer a promising starting point with rich visual and semantic knowledge acquired through web-scale pretraining, but naive supervised fine-tuning (SFT) on such data can cause them to overfit to head classes. Although reinforcement learning (RL) is reported to generalize better than SFT, our analysis shows that its gains under Group Relative Policy Optimization (GRPO) do not consistently extend to tail cl",
+   "url": "https://arxiv.org/abs/2611.37281",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m2",
+    "m3",
+    "mm",
+    "rl"
+   ],
+   "matched": [
+    "fine-tuning",
+    "grpo",
+    "pretraining",
+    "reinforcement learning",
+    "vision-language"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning",
+   "summary": "Multi-agent collaboration has become an effective test-time paradigm for complex reasoning in vision-language models (VLMs), yet existing methods execute a fixed chain of agents on every input regardless of question difficulty. On easy multimodal questions, running additional agents causes overthinking and wastes tokens; on hard questions, passing unfinished flawed reasoning text across agents accumulates and propagates early visual errors. To overcome both limitations, we propose RELAY (Readout-Driven Early Stopping and Visual Relay), a simple, training-free early-stopping framework for multi",
+   "url": "https://arxiv.org/abs/2611.37149",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "mm",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "multi-agent",
+    "multimodal",
+    "reasoning",
+    "vision-language"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+   "summary": "Readout tools play an important role in mechanistic interpretability by mapping intermediate transformer representations to interpretable concepts. Existing linear readouts may miss concepts recoverable through nonlinear computation, while unrestricted nonlinear decoding can retrieve additional information from other prompt positions. We introduce iLens, a training-free mechanistic interpretability tool for reading and editing concepts in intermediate transformer representations. By applying attention knockout to block access to other token representations in the remaining layers, iLens makes ",
+   "url": "https://arxiv.org/abs/2611.36483",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "in",
+    "m1",
+    "mm"
+   ],
+   "matched": [
+    "attention",
+    "interpretability",
+    "transformer",
+    "vision-language"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+   "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple ",
+   "url": "https://arxiv.org/abs/2611.34703",
+   "date": "2026-11-25",
+   "upvotes": 38,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m5",
+    "rl",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "distillation",
+    "reinforcement learning"
+   ],
+   "score": 9.8
+  },
+  {
+   "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+   "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical a",
+   "url": "https://arxiv.org/abs/2611.36088",
+   "date": "2026-11-25",
+   "upvotes": 57,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m4",
+    "vd"
+   ],
+   "matched": [
+    "benchmark",
+    "world model"
+   ],
+   "score": 9.7
+  },
+  {
+   "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+   "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Across three complete development sets and three seeds, adding gold evidence does not reliably improve O",
+   "url": "https://arxiv.org/abs/2611.36826",
+   "date": "2026-11-27",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 30,
+   "lab": false,
+   "modules": [
+    "m3",
+    "m5",
+    "sy"
+   ],
+   "matched": [
+    "distillation",
+    "fine-tuning",
+    "retrieval-augmented"
+   ],
+   "score": 9.0
+  },
+  {
+   "title": "AliceAI-Foundation-80B-A3B-Base",
+   "summary": "We present AliceAI-Foundation-80B-A3B-Base, a mixture-of-experts language model with 80 billion total parameters and approximately 3 billion active parameters per token, trained from scratch at Yandex and released under the Apache 2.0 license. The model combines Kimi Delta Attention with full attention, uses Attention Residuals, and is trained with Muon. Training comprises general pretraining on 17.5 trillion tokens, two context-extension stages, and a dedicated stage for reasoning and agentic interaction. We describe the data collection and augmentation pipelines, evaluation protocols, archit",
+   "url": "https://arxiv.org/abs/2611.34529",
+   "date": "2026-11-24",
+   "upvotes": 10,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m1",
+    "m2",
+    "m4",
+    "rs"
+   ],
+   "matched": [
+    "attention",
+    "evaluation",
+    "pretraining",
+    "reasoning"
+   ],
+   "score": 9.0
+  },
+  {
+   "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+   "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present MaLiang, which conditions a video diffusion transformer directly on a per-pixel integer map representing the scene, characters, body parts, and attack effects. Our Native Numerical Conditioning method encodes this map with a 9.4-million-parameter class-pooling encoder, eliminating the need to render proxy footage or enc",
+   "url": "https://arxiv.org/abs/2611.35782",
+   "date": "2026-11-25",
+   "upvotes": 8,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "g1",
+    "h1",
+    "m1",
+    "vd"
+   ],
+   "matched": [
+    "diffusion",
+    "transformer",
+    "video generation"
+   ],
+   "score": 8.8
+  },
+  {
+   "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+   "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce μ-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 too",
+   "url": "https://arxiv.org/abs/2611.34920",
+   "date": "2026-11-24",
+   "upvotes": 7,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "a1",
+    "m4",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "speech",
+    "voice"
+   ],
+   "score": 8.7
+  },
+  {
+   "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+   "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable set of natural-language options in a single forward pass. These options can describe act",
+   "url": "https://arxiv.org/abs/2611.37375",
+   "date": "2026-11-27",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 44,
+   "lab": false,
+   "modules": [
+    "mm",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "multimodal"
+   ],
+   "score": 8.4
+  },
+  {
+   "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+   "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate hete",
+   "url": "https://arxiv.org/abs/2611.37948",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m2",
+    "mm"
+   ],
+   "matched": [
+    "pretraining",
+    "transformer",
+    "vision-language"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "AtomEx: Atomic Explanations of Vision Transformers with Integer Scorecards",
+   "summary": "A visual explanation should make its components understandable and give a simple rule for combining them. Heat maps show where the relevant evidence lies, but not how it combines into a decision. We introduce AtomEx, a method that explains the class decision of a frozen vision transformer using recurring spatial components and an integer scorecard. A component earns points when its area exceeds its threshold, and the image is accepted when the total reaches the required score. AtomEx learns the components from the classifier's own tokens and decisions, without a segmentation model or part anno",
+   "url": "https://arxiv.org/abs/2611.37752",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "v1"
+   ],
+   "matched": [
+    "segmentation",
+    "transformer",
+    "vision transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+   "summary": "Best-of-N selection scores N candidates with a reward model, requiring N full forward passes. Since intermediate transformer layers are known to carry rich task-relevant information, we ask whether early layers of a reward model can filter candidates before committing to full-depth evaluation. We propose REE-BoN, a \"retrieve-rerank\" pipeline along the depth axis of a reward model: shallow layers cheaply narrow the candidate set, and deeper layers discriminate among the shortlist. To make early layers reliable filters, we train lightweight exit heads on a frozen backbone with a margin-weighted ",
+   "url": "https://arxiv.org/abs/2611.37705",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m3",
+    "m4"
+   ],
+   "matched": [
+    "evaluation",
+    "reward model",
+    "transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
+   "summary": "There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions. ASR systems consistently perform less well with spontaneous speech compared with planned speech. Using a dataset of thirteen adult males of non-standard varieties of British English, we provide a linguistic evaluation of by-speaker ASR performance, analysing disfluency and articulatory imprecision to better understand ASR transcription errors. We observe between-speaker variability across the dataset and a complex interaction of speech features that can explain",
+   "url": "https://arxiv.org/abs/2611.37690",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "m4"
+   ],
+   "matched": [
+    "asr",
+    "evaluation",
+    "speech",
+    "speech recognition"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "A linguistic evaluation of transcription errors produced by an automatic speech recognition system",
+   "summary": "Automatic speech recognition (ASR) systems are increasingly employed to transcribe real-life spoken interactions. The outputs of these systems are known to contain errors, though developers often report only overall error rates which conceal vital information about the errors and their impacts on the transcript. The current article applies linguistic and phonetic analysis to errors produced by a state-of-the-art open-source ASR system with a dataset of thirteen male speakers with non-standard British English accents. We find that errors account for around 10% of the transcripts and that substi",
+   "url": "https://arxiv.org/abs/2611.37415",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "m4"
+   ],
+   "matched": [
+    "asr",
+    "evaluation",
+    "speech",
+    "speech recognition"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+   "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share of queries, and that on a Raspberry Pi 5 the recomputation needed for exact checks costs a concurrently running language model 23-31% of its decoding speed on the CPU. Here we ask whether a neural processing unit (NPU) makes exact verification practical. On a Raspberry Pi 5 with a",
+   "url": "https://arxiv.org/abs/2611.37400",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "p3",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "embedding",
+    "rag",
+    "retrieval-augmented",
+    "verifier"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026",
+   "summary": "Parallel inference-time scaling refers to a group of large language model (LLM) scaling techniques that increase inference-time compute via multiple parallel generations. In this paper, we present a novel parallel scaling approach for Video LLMs with reasoning, developed for the CERTH-ITI participation in the TREC 2026 Video Question Answering (VQA) track. We address both multiple-choice (MC) and open-ended answer generation (AG) video QA tasks, which require spatio-temporal reasoning and audio-visual understanding. In contrast to prior work that uses a fixed spatio-temporal resolution across ",
+   "url": "https://arxiv.org/abs/2611.37299",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "m5",
+    "rs"
+   ],
+   "matched": [
+    "audio",
+    "inference",
+    "inference-time scaling",
+    "reasoning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "RiverFormer: Attention Based Operational Streamflow Forecasting",
+   "summary": "Operational streamflow forecasting requires models to translate historical meteorological conditions and future weather forecasts into discharge predictions. An important distinction from conventional time-series forecasting is that observed discharge is unavailable as an initial condition at inference time. Models must instead infer the evolving catchment state from historical meteorological forcings and static attributes by learning rainfall--runoff dynamics rather than extrapolating the observed target series. We introduce RiverFormer, an end-to-end, fully parallel Transformer architecture ",
+   "url": "https://arxiv.org/abs/2611.37214",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m5"
+   ],
+   "matched": [
+    "attention",
+    "inference",
+    "transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Zero-Shot versus Fine-Tuned Transformers for Sentence-Level Media Bias Detection",
+   "summary": "Detecting bias in news text remains challenging because biased language is often subtle. We compare five transformer models (BERT, DistilBERT, RoBERTa, DeBERTa-v3, and BART) for sentence-level media bias classification on the expert-annotated BABE corpus, evaluating NLI-based zero-shot inference for four of them and parameter-efficient (QLoRA) fine-tuning for four. Three of the four zero-shot models perform at or near chance, and fine-tuning outperforms zero-shot inference by 22 to 28 percentage points for every architecture evaluated in both settings. Among fine-tuned models, ranking does not",
+   "url": "https://arxiv.org/abs/2611.37181",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m3",
+    "m5"
+   ],
+   "matched": [
+    "fine-tuning",
+    "inference",
+    "transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+   "summary": "Production inference frameworks such as vLLM and SGLang span models, devices, schedulers, and workloads. Their breadth creates a large, coupled optimization surface: retrieving editable fragments does not give a coding agent a coherent view of the complete execution path or a change's end-to-end effects. EngineTailor instead provides each model-device-workload target with a minimal but complete inference engine. It excludes unrelated serving functionality while retaining the target's complete execution and verification path. A Manager Agent turns measured bottlenecks into bounded tasks for fre",
+   "url": "https://arxiv.org/abs/2611.37129",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "m5",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "coding agent",
+    "inference",
+    "serving"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+   "summary": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the same agent produces markedly different videos depending on how it writes the prompt, and what works ",
+   "url": "https://arxiv.org/abs/2611.37090",
+   "date": "2026-11-27",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 0,
+   "lab": false,
+   "modules": [
+    "g1",
+    "rs",
+    "sy",
+    "vd"
+   ],
+   "matched": [
+    "agent",
+    "diffusion",
+    "reasoning",
+    "video generation"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+   "summary": "Tool documentation tells an agent how to call a tool, but only calling it shows what it returns. Multi-turn function calling runs on exactly this missing knowledge. Arguments must match the formats a tool expects, and identifiers returned by one call must feed the next. Existing remedies either keep the agent reading, rewriting the documentation into better text about the tool, or keep it paying, rediscovering tool behavior inside every task; and task success alone cannot show whether such guidance helps. We introduce Lightweight Tool Probing (LTP): before any task, a model probes a toolset on",
+   "url": "https://arxiv.org/abs/2611.36974",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "in",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "function calling",
+    "guidance",
+    "probing"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+   "summary": "Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialToM, a benchmark for embodied spatial theory of mind, where agents must reconstruct others' mental states from spatial perspectives, observation histories, and goal-directed actions. SpatialToM organizes 14 task types into three hierarchical tiers: (L0) Perception, reasoning about perspective and visibility; (L1) Cognition, attributing and integrating others' knowledge and beliefs; and (L2) Action,",
+   "url": "https://arxiv.org/abs/2611.36849",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "m4",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "multi-agent",
+    "reasoning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B",
+   "summary": "Token-and-duration transducer (TDT) models enable accurate speech transcription, but translating their model-level efficiency into high-performance GPU serving requires execution strategies tailored to the distinct demands of encoding and decoding. We present an optimized inference engine for Parakeet TDT 0.6B on an NVIDIA H100 GPU. Our stage-specific engine combines row-packed FP8 encoding, shape-specialized fusion and persistent megakernel decoding without per-step launches or host synchronization. It overlaps front-end processing with encoding and applies accuracy-gated frame merging with s",
+   "url": "https://arxiv.org/abs/2611.36848",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "m5"
+   ],
+   "matched": [
+    "asr",
+    "inference",
+    "serving",
+    "speech"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models",
+   "summary": "Test-time reinforcement learning (RL) adapts a vision-language model (VLM) to a new distribution using only unlabeled questions, typically by rewarding the answer that most of the model's samples agree on. This works on multiple-choice questions, where the prompt lists candidate answers, but often fails on open-ended ones, where the model must produce the answer itself: a correct answer the model already samples can lose the vote to a frequent mistake, and RL then reinforces the mistake. On six ImageNet and DomainNet distribution shifts, this agreement reward lowers open-ended recognition accu",
+   "url": "https://arxiv.org/abs/2611.36766",
+   "date": "2026-11-27",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "mm",
+    "rl"
+   ],
+   "matched": [
+    "imagenet",
+    "reinforcement learning",
+    "vision-language",
+    "vlm"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+   "summary": "Reinforcement learning (RL) with rewards from LLM judges is increasingly used to improve medical multimodal large language models (MLLMs), yet the reliability and reproducibility of these pipelines remain insufficiently examined. We identify four fundamental limitations: uninformative reward groups when sampled answers receive identical scores, reward exploitation through listing multiple possible answers or repetitive reasoning, insufficient domain knowledge in the starting model, and evaluation bias from reliance on a single judge. We introduce MedFrame-R1, an open-source framework in an eff",
+   "url": "https://arxiv.org/abs/2611.36732",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m4",
+    "mm",
+    "rl",
+    "rs"
+   ],
+   "matched": [
+    "evaluation",
+    "multimodal",
+    "reasoning",
+    "reinforcement learning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
+   "summary": "Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between the sampled instants, and denser sampling raises the computational cost with every added frame. We introduce MotionMEM, which augments the frame memory with self-supervised motion tokens that record the changes between the sampled frames. A motion encoder, built on a frozen video VAE, summarizes each completed window of video into a single token. It ",
+   "url": "https://arxiv.org/abs/2611.36715",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "m1",
+    "mm",
+    "v1"
+   ],
+   "matched": [
+    "sampling",
+    "self-supervised",
+    "vae",
+    "vision-language"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Codec-guided Selection Cheaply Removes Redundant Frames for Video LMMs",
+   "summary": "For temporal reasoning over videos, Large Multimodal Models (LMMs) commonly rely on dense sampling at a fixed frame rate. Consecutive frames are often nearly identical, yet each sampled frame adds visual tokens that the LMM must encode and attend to. While embedding-based selectors drop these redundant frames, they must first process every candidate frame with a vision backbone, reducing or even undoing the time saved in the LMM. In this work, we posit that selection should take place before the LMM or any other model processes the video, i.e., at decoding time. We propose CodecSelect, a train",
+   "url": "https://arxiv.org/abs/2611.36681",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "mm",
+    "p3",
+    "rs"
+   ],
+   "matched": [
+    "embedding",
+    "multimodal",
+    "reasoning",
+    "sampling"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
+   "summary": "General-purpose multimodal agents increasingly serve as robot policies that perceive, reason, and act through tools, but whether they use their own failures to improve subsequent actions remains unclear. Existing evaluations conflate clean execution with recovery, while success over repeated attempts can improve through resampling alone. We introduce LEAF (Learning From Failure Benchmark), comprising 40 manipulation tasks built around hidden traps that cannot be resolved by blindly repeating the initial strategy. LEAF supports interchangeable agent and robot harnesses above one MCP interface, ",
+   "url": "https://arxiv.org/abs/2611.36670",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "m4",
+    "mm",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "mcp",
+    "multimodal"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking",
+   "summary": "Communication network engineering in enterprise environments is complex and error-prone, since configuration mistakes or overlooked topology changes can disrupt operations and introduce security risks. Automation research has mainly targeted textual, device-level configuration, giving less attention to topology updates. Recent intent-based networking (IBN) approaches use large language models (LLMs) to simplify network engineering, and best practice recommends automated verification to reduce erroneous or hallucinated outputs; existing verification mainly analyzes device configurations, overlo",
+   "url": "https://arxiv.org/abs/2611.36629",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "m1",
+    "mm",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "attention",
+    "multi-agent",
+    "multimodal"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Loo-P beyond Language: Scaling Looped Transformers with Structured Residuals",
+   "summary": "Looped Transformers trade independent parameters for repeated computation, yet effective training, scaling, and performance at matched compute remain open questions. We introduce Loo-P, a pretraining recipe that combines structured residuals with hyperparameter transfer. Normalized module-wise and visit-wise coefficients allocate computation across attention, feed-forward modules, and recurrent visits, while coordinated residual and optimizer scaling support transfer across recurrence counts and unique depths. Selected on small task-specific proxies, these coefficients add no learned parameter",
+   "url": "https://arxiv.org/abs/2611.36567",
+   "date": "2026-11-26",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "m2",
+    "p6"
+   ],
+   "matched": [
+    "attention",
+    "optimizer",
+    "pretraining",
+    "recurrent"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+   "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+   "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+   "date": "2026-11-25",
+   "lab": true,
+   "sources": [
+    "NVIDIA Technical Blog"
+   ],
+   "modules": [
+    "m1",
+    "m5"
+   ],
+   "matched": [
+    "attention",
+    "inference",
+    "serving"
+   ],
+   "score": 9.0
+  },
+  {
+   "title": "Supercharging transformer residual connections",
+   "summary": "Algorithms & Theory",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "date": "2026-11-23",
+   "lab": true,
+   "sources": [
+    "Google Research"
+   ],
+   "modules": [
+    "h1",
+    "m1"
+   ],
+   "matched": [
+    "transformer"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "summary": "",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "date": "2026-11-26",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "ag",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "multi-agent"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "An Indic Voice Agent with CUGA",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+   "date": "2026-11-25",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "a1",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "voice"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "date": "2026-11-24",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [
+    "rs"
+   ],
+   "matched": [
+    "reasoning"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "date": "2026-11-24",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [
+    "rs"
+   ],
+   "matched": [
+    "reasoning"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "date": "2026-11-23",
+   "lab": true,
+   "sources": [
+    "Google DeepMind"
+   ],
+   "modules": [
+    "sy"
+   ],
+   "matched": [
+    "agent"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Verifiable Social Reasoning for LLM Assistants",
+   "summary": "Generative AI",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "date": "2026-11-25",
+   "lab": true,
+   "sources": [
+    "Google Research"
+   ],
+   "modules": [
+    "rs"
+   ],
+   "matched": [
+    "reasoning"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "date": "2026-11-30",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "mm"
+   ],
+   "matched": [
+    "vision-language"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "date": "2026-11-26",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "m4"
+   ],
+   "matched": [
+    "benchmark"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "summary": "",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "date": "2026-11-25",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "m5"
+   ],
+   "matched": [
+    "inference"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "How to build and maintain an agentic evaluation",
+   "summary": "",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "date": "2026-11-23",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "m4"
+   ],
+   "matched": [
+    "evaluation"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+   "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory. NVIDIA Cosmos 3 Nano is a world...",
+   "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+   "date": "2026-11-24",
+   "lab": true,
+   "sources": [
+    "NVIDIA Technical Blog"
+   ],
+   "modules": [
+    "vd"
+   ],
+   "matched": [
+    "video generation"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Searching for distant planets with Astra",
+   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "date": "2026-11-24",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "How Intentful uses dots to make more time for growth",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "date": "2026-11-24",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  }
+ ]
+}
