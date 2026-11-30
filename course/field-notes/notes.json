@@ -1,5 +1,43 @@
 [
   {
+    "id": "openai-adversarial-distillation-defenses",
+    "date": "2026-11-20",
+    "kind": "policy",
+    "title": "OpenAI describes layered defenses against adversarial distillation of its models",
+    "summary": "OpenAI's post describes protecting frontier models from distillation by unauthorized parties (training a rival on a model's outputs): model training, safeguards and classifiers, API-level protections, detection of coordinated extraction campaigns, and enforcement against the accounts behind them. It says it tracks how common abuse is and how long detection-to-enforcement takes. Secondary coverage, not verified against the post, reports an internal red-team test where the GPT-6.2 safeguards cut reasoning-extraction success from 54.0 percent to 0.2 percent.",
+    "why": "Distillation (m5-2) is a standard way to build small models, but it is also a way to copy a competitor's. This shows labs now treat output access as something to defend, which affects which models you may legally or practically distill from.",
+    "eli5": "Copying a teacher's answers to train your own tutor is normal in school but not allowed when the answers are the teacher's secret recipe.",
+    "lessons": [
+      "m5-2"
+    ],
+    "sources": [
+      {
+        "title": "Combatting adversarial distillation (OpenAI, 2026-11-20)",
+        "url": "https://openai.com/index/combatting-adversarial-distillation/"
+      }
+    ]
+  },
+  {
+    "id": "moe-expert-streaming-180b-32gb",
+    "date": "2026-11-18",
+    "kind": "tool",
+    "title": "Hugging Face: running a 180B-parameter MoE on a 32 GB Mac by streaming experts from SSD",
+    "summary": "Reported: a Hugging Face blog post describes an experimental Transformers change (a draft pull request, not merged) that keeps only the always-needed weights and a 12 GiB expert cache in memory and streams the rest from SSD. With it, the 180B-parameter Qwen3.8-Flash-Next model, about 43 GB of compressed routed experts, ran on a 32 GB M5 MacBook Pro at about 13.8 tokens per second on short answers, roughly 6 percent behind a dedicated engine.",
+    "why": "Makes the MoE memory-versus-compute split concrete (m5-3, ar-2): only a few experts are used per token, so a model far larger than RAM can run, at the cost of SSD reads. Quantization (m5-1) shrinks the files being streamed. Experimental and tested on short answers.",
+    "eli5": "Keep only the books you are reading on your desk and fetch the rest from the shelf as needed.",
+    "lessons": [
+      "m5-3",
+      "ar-2",
+      "m5-1"
+    ],
+    "sources": [
+      {
+        "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers (Hugging Face blog)",
+        "url": "https://huggingface.co/blog/moe-expert-streaming"
+      }
+    ]
+  },
+  {
     "id": "more-agents-vs-more-samples",
     "date": "2026-11-13",
     "kind": "paper",
