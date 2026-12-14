@@ -1,5 +1,48 @@
 [
   {
+    "id": "commitment-tuning-reasoning-without-rationales",
+    "date": "2026-12-04",
+    "kind": "paper",
+    "title": "Google's commitment tuning: training reasoning models from question-answer pairs alone",
+    "summary": "Reported: Google Research proposes a family of losses with one commitment parameter that moves between reinforcement learning and maximum likelihood (the objective behind supervised fine-tuning), so a model can learn to reason from final answers without annotated rationales. Secondary coverage says plain GRPO failed from a cold start in this setting, while their method (GARL) beat GRPO on majority-vote and pass at 16 across Qwen 3 (0.6B and 8B) and Gemma 4 E4B on three benchmarks. Details not checked against the paper.",
+    "why": "Connects the two training styles in the course: supervised tuning on worked examples (m3-1) and reinforcement learning with verifiable rewards (m3-5, rs-3). It suggests the choice is a dial, and that RL from scratch can stall when no model output is ever correct.",
+    "eli5": "Practising only from the answer key: a dial lets you copy the key at first, then learn to work out answers yourself.",
+    "lessons": [
+      "rs-3",
+      "m3-5"
+    ],
+    "sources": [
+      {
+        "title": "Commitment tuning: Training reasoning models without annotated rationales (Google Research blog)",
+        "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+      }
+    ]
+  },
+  {
+    "id": "frontiercs-2-agents-rewrite-paper-code",
+    "date": "2026-12-03",
+    "kind": "benchmark",
+    "title": "FrontierCS 2: can agents rewrite the key idea of a paper well enough to beat its authors?",
+    "summary": "Reported: Berkeley's FrontierCS 2 has 48 open-ended R&D tasks across 13 computer-science areas. Each starts from a real paper's code repository with its main contribution removed; an agent gets 5 hours and passes only if its patch beats the authors' code on every metric and every held-out workload. The top result among 20 evaluated models was 28 of 48 tasks (58 percent) for Claude Opus 5.5 in Claude Code, then 26 for two Gemini 4 variants. In the paper's 12-agent evaluation, 16 tasks were never solved. One source says the blog and paper counts differ.",
+    "why": "A strict, outcome-based agent eval (m4-8, m4-7): hidden workloads and a beat-the-baseline rule are hard to game, unlike rubric grading. It also shows how far agents (sy-5) now go on research-style engineering, while a third of tasks stay unsolved.",
+    "eli5": "Erase the clever part of a science project's code and see if a robot can rebuild it better, within five hours.",
+    "lessons": [
+      "m4-8",
+      "m4-7",
+      "sy-5"
+    ],
+    "sources": [
+      {
+        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (BAIR blog)",
+        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+      },
+      {
+        "title": "FrontierCS-2: tasks, evaluators and judge (GitHub)",
+        "url": "https://github.com/FrontierCS/FrontierCS-2"
+      }
+    ]
+  },
+  {
     "id": "amazon-ergo-open-weights",
     "date": "2026-12-01",
     "kind": "release",
