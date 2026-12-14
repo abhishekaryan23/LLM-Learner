@@ -1,0 +1,1103 @@
+{
+ "generated": "2026-12-14",
+ "items": [
+  {
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad ",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "date": "2026-12-09",
+   "upvotes": 126,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m2",
+    "rs"
+   ],
+   "matched": [
+    "pretraining",
+    "reasoning"
+   ],
+   "score": 16.6
+  },
+  {
+   "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+   "summary": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE during upcycling, with no pretraining, once two things are right. Timing: removed late in distillation, RoPE costs 7.3 points that the model never recovers; removed on random steps early, it costs litt",
+   "url": "https://arxiv.org/abs/2612.18111",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m2",
+    "m5",
+    "p6"
+   ],
+   "matched": [
+    "attention",
+    "distillation",
+    "pretraining",
+    "recurrent",
+    "rope",
+    "transformer"
+   ],
+   "score": 14.0
+  },
+  {
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or clos",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "date": "2026-12-11",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 51,
+   "lab": false,
+   "modules": [
+    "mm",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "chain-of-thought",
+    "vision-language",
+    "vlm"
+   ],
+   "score": 13.1
+  },
+  {
+   "title": "The Scar of RL: Membership Inference Attack for Reasoning Models",
+   "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations. Existing membership inference attacks, developed primarily for pretraining and supervised fine-tuning, typically exploit reduced loss on observed target sequences. However, this principle does not translate directly to RL, where training optimizes rewards over model-g",
+   "url": "https://arxiv.org/abs/2612.18954",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "rl",
+    "rs"
+   ],
+   "matched": [
+    "benchmark",
+    "fine-tuning",
+    "inference",
+    "pretraining",
+    "reasoning",
+    "reinforcement learning"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "Autonomous Inference-Time Scaling for Multimodal Models",
+   "summary": "This thesis investigates inference-time scaling for text-to-image generation and instruction-guided image editing. Advances in latent diffusion and autoregressive modeling have produced multimodal large language models (MLLMs) that can interpret, generate, and edit images with a single set of weights. Existing inference-time scaling methods often rely on external multimodal or language models, increasing computational costs and limiting accessibility. We propose an autonomous scaling framework in which a single model uses its own capabilities to generate or edit an image, evaluate the result, ",
+   "url": "https://arxiv.org/abs/2612.18686",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "m5",
+    "mm",
+    "rs"
+   ],
+   "matched": [
+    "diffusion",
+    "image generation",
+    "inference",
+    "inference-time scaling",
+    "multimodal",
+    "text-to-image"
+   ],
+   "score": 12.0
+  },
+  {
+   "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+   "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representat",
+   "url": "https://arxiv.org/abs/2612.18324",
+   "date": "2026-12-11",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 14,
+   "lab": false,
+   "modules": [
+    "a1",
+    "m5",
+    "rl"
+   ],
+   "matched": [
+    "audio",
+    "distillation",
+    "reinforcement learning",
+    "speech",
+    "text-to-speech"
+   ],
+   "score": 11.4
+  },
+  {
+   "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
+   "summary": "Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing computational demands of increasingly capable models limit the scale and duration of simulations. Sparse mixture-of-experts (MoE) architectures offer a way to increase model capacity without proportionally increasing inference cost. Here, we develop a sparse MoE graph-free transformer MLIP by converting the feed-forward layers of a trained dense model into smaller experts, routing each atom to a single expert per layer. We investigate fixed",
+   "url": "https://arxiv.org/abs/2612.18623",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ar",
+    "h1",
+    "m1",
+    "m5"
+   ],
+   "matched": [
+    "inference",
+    "mixture of experts",
+    "moe",
+    "transformer"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction",
+   "summary": "Selecting an object in a 3D Gaussian scene requires both a consistent set of primitives and dense masks in every registered image, and correcting that selection requires inspecting the scene from many viewpoints. We present Look Again, an interactive Gaussian segmentation framework in which a learned segmentor and a visual agent operate on one shared primitive target. Frozen DINOv3 descriptors are lifted onto Gaussians and processed by a point transformer with signed click attention. The predicted primitive probabilities are projected into each view and refined by an RGB decoder, so every corr",
+   "url": "https://arxiv.org/abs/2612.17945",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "sy",
+    "v1"
+   ],
+   "matched": [
+    "agent",
+    "attention",
+    "segmentation",
+    "transformer"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
+   "summary": "Deploying heterogeneous multi-agent systems in dynamic, unknown environments poses significant coordination challenges, particularly when global state information is unavailable and communication is intermittent. Traditional map-based and synchronous coordination methods are inherently fragile in these settings, often failing when moving obstacles corrupt occupancy grids or variable task execution times disrupt step-by-step planning. To bridge this gap, we introduce the Memory-augmented Asynchronous Class-based Multi-Agent Transformer (MACMAT) framework, a decentralized architecture for maples",
+   "url": "https://arxiv.org/abs/2612.17761",
+   "date": "2026-12-10",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "h1",
+    "m1",
+    "rl",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "multi-agent",
+    "reinforcement learning",
+    "transformer"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+   "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method",
+   "url": "https://arxiv.org/abs/2612.17344",
+   "date": "2026-12-10",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "m5",
+    "vd"
+   ],
+   "matched": [
+    "diffusion",
+    "distillation",
+    "guidance",
+    "video generation",
+    "video understanding"
+   ],
+   "score": 10.0
+  },
+  {
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interf",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "date": "2026-12-10",
+   "upvotes": 65,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "sy"
+   ],
+   "matched": [
+    "agent"
+   ],
+   "score": 8.5
+  },
+  {
+   "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+   "summary": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches with rotary position gaps and past-image shifts in target hidden features. Based on these findings, we introduce VistaSpec, a lossless, retraining-free framework that manages agent history along two dim",
+   "url": "https://arxiv.org/abs/2612.14598",
+   "date": "2026-12-08",
+   "upvotes": 2,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m5",
+    "mm",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "multimodal",
+    "speculative decoding",
+    "vision-language"
+   ],
+   "score": 8.2
+  },
+  {
+   "title": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
+   "summary": "We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover segmentation, natural-habitat distribution estimation, road-network prediction, and elevation regression. We benchmark six established 3D architectures across these tasks, and investigate the potential of MALiBU3D for training ALS foundation models through supervised multitask and self-supervised pretraining. We find that simple linear probes on frozen backbones approach fully sup",
+   "url": "https://arxiv.org/abs/2612.18889",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m2",
+    "m4",
+    "v1"
+   ],
+   "matched": [
+    "benchmark",
+    "pretraining",
+    "segmentation",
+    "self-supervised"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks",
+   "summary": "A multimodal benchmark score mixes questions that need the image or audio with questions that can be answered without it. Benchmarks that screen out text-answerable questions treat this as a yes-or-no check; they do not tell how much of the image or audio a question needs. We measure this for each question by giving text-only language models more and more description of the media: none, the words it contains (OCR or speech transcripts), a short caption, and a detailed caption. A question's level is the lowest of these by which at least three of five models have answered correctly, or level 4 i",
+   "url": "https://arxiv.org/abs/2612.18841",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "m4",
+    "mm"
+   ],
+   "matched": [
+    "audio",
+    "benchmark",
+    "multimodal",
+    "speech"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training",
+   "summary": "An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine perceptual dimensions of Chinese synthesized speech. We construct 90,667 unique audio pairs by comparing candidates generated for the same text and reference voice, both within and across synthesis systems. Each model learns a dimension-specific scalar reward from pairwise preferences. On 3,256 internal naturalness comparisons, VoiceJudge agrees with listeners on 67.35\\% of pairs, with higher accuracy across systems (76.40\\%) than within a",
+   "url": "https://arxiv.org/abs/2612.18832",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "m4"
+   ],
+   "matched": [
+    "audio",
+    "evaluation",
+    "speech",
+    "voice"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Difference in Task Performance on Sparse Speech Representations",
+   "summary": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this work investigates changes in task performance in sparse speech representations, providing interpretability analysis under the Information Bottleneck (IB) framework. Autoencoders with varying sparsity ",
+   "url": "https://arxiv.org/abs/2612.18817",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "a1",
+    "in",
+    "m1",
+    "v1"
+   ],
+   "matched": [
+    "attention",
+    "interpretability",
+    "self-supervised",
+    "speech"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute",
+   "summary": "Collectible Card Games (CCGs) are challenging environments for Artificial Intelligence due to hidden information, stochastic card draws, large action spaces, and long-term strategic dependencies. This paper presents the reinforcement learning agent for CCG that employs a transformer-based architecture to reason over embedded representations of game states and legal actions. Our experimental domain is Scripts of Tribute, a computational framework used in the Tales of Tribute AI Competition, organized annually with the IEEE Conference on Games. Experimental results show that our agent outperform",
+   "url": "https://arxiv.org/abs/2612.18784",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "rl",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "reinforcement learning",
+    "transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Coordinating RL Agents through Scalable Inference-Time Search",
+   "summary": "Multi-Agent Reinforcement Learning (MARL) is a powerful approach to large-scale systems control, such as power grids and traffic networks, where dozens to hundreds of agents must coordinate effectively. Furthermore, such systems often operate in digital or simulated settings, which allows for inference-time search to significantly improve upon zero-shot performance. A current leading approach in this setting is COMPASS, which builds a continuous family of policies conditioned on latent vectors that can be efficiently searched at test time, but requires all agents to share a single latent vecto",
+   "url": "https://arxiv.org/abs/2612.18577",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "m5",
+    "rl",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "inference",
+    "multi-agent",
+    "reinforcement learning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
+   "summary": "A benchmark that repeatedly guides model choices serves as a validation set. We track the gap between benchmark and independent test accuracy in searches with random changes or classifier code written by Qwen3.8-27B. In a Transformer task with random labels, benchmark accuracy rises from 48.93% to 57.13% in eight rounds with one bit of feedback per round (whether the candidate beats the current model). Independent test accuracy stays near chance. On BANKING77, the gap grows even when candidates are chosen before scoring. Showing the Qwen agent public test scores alongside validation scores wid",
+   "url": "https://arxiv.org/abs/2612.18423",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m4",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
+   "summary": "A corrupted multimodal observation can distort a world model's belief and its predicted future. Noise, semantic conflict, delay, and staleness require different responses, and some repairs are unsupported by available evidence. We introduce WorldTriage, a belief-conditioned inference-time repair layer for frozen multimodal world models whose declared scope is local embedding noise and anchored suffix conflict. WorldTriage separates whether to intervene from how to repair. An event head uses the predictive prior and innovation to route local noise to temporal shrinkage; a set-level head localiz",
+   "url": "https://arxiv.org/abs/2612.18338",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m5",
+    "mm",
+    "p3",
+    "vd"
+   ],
+   "matched": [
+    "embedding",
+    "inference",
+    "multimodal",
+    "world model"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+   "summary": "Recursive self-improvement (RSI) via coding agents offers a promising paradigm for automating ML infrastructure iteration. In our production post-training and reinforcement learning (RL) stack, tightly coupling distributed training (Megatron-LM), rollout sampling (SGLang), asynchronous orchestration (Ray), and online weight synchronization, deploying coding-agent RSI exposed two practical bottlenecks: (1) static, stateless workflows stall as bottlenecks shift across tasks and stages, while serial agents leave GPUs idle and uncoordinated parallel agents collide on shared code; and (2) static la",
+   "url": "https://arxiv.org/abs/2612.18215",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "m2",
+    "rl",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "distributed training",
+    "reinforcement learning",
+    "sampling"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Budget-Constrained Pruning through a Bilevel Continuous Relaxation",
+   "summary": "Structured pruning cuts the inference cost of a neural network by removing entire structures, such as neurons, convolutional filters, channels or attention heads. Choosing which structures to remove under a FLOP budget is a combinatorial problem: the number of subnetworks that fit the budget grows exponentially with network size. We study a bilevel continuous relaxation of this problem. Each structure carries a score in $[0,1]$, and the scores range over the budget polytope, the convex hull of the feasible binary masks. A single parameter couples the scores to the weights: it leaves a structur",
+   "url": "https://arxiv.org/abs/2612.18138",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "m5",
+    "p6"
+   ],
+   "matched": [
+    "attention",
+    "convolutional",
+    "inference",
+    "pruning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+   "summary": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities. We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. We organize the benchmark into 11 tasks across three dimensions: retrieval, reasoning, and management. Its questions",
+   "url": "https://arxiv.org/abs/2612.18117",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m4",
+    "mm",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "multimodal",
+    "reasoning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate reposi",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m2",
+    "m4"
+   ],
+   "matched": [
+    "benchmark",
+    "contamination",
+    "evaluation",
+    "pre-training"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "LoRA Rank Allocation from a Searched Mixture of Three Layer Signals Gives No Gain over Uniform Rank: A Controlled Study",
+   "summary": "Low-rank adaptation (LoRA) gives every adapted layer the same rank. Several methods instead distribute a rank budget by an estimate of layer importance. We introduce and test one such design, task-specific dynamic LoRA (TSDLoRA). It scores each layer before fine-tuning by attention entropy, a gradient norm and a rollout increment. Searched weights mix the three signals, and rank goes to the query and value projections. The primary evaluation uses eight commonsense tasks, three decoders of 1-1.5B parameters, five seeds and a holdout split unseen by the search. TSDLoRA trains half the adapter pa",
+   "url": "https://arxiv.org/abs/2612.18087",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "m3",
+    "m4"
+   ],
+   "matched": [
+    "attention",
+    "evaluation",
+    "fine-tuning",
+    "lora"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Policy Placement and Evidence Access in Multi-Agent EHR Workflows",
+   "summary": "Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline with Claude Haiku 5.5 on 60 duplicate-medication tasks, 60 duplicate-HbA1c tasks, and 150 benchmark write tasks. We vary which agents receive the policy and what information is passed to the writer and verifier. In all 165 traced runs that placed a duplicate medication order, no agent retrieved the prior order. When either the writer or the verifier received the",
+   "url": "https://arxiv.org/abs/2612.17996",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "ag",
+    "m4",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "multi-agent",
+    "verifier"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "C2F-GRPO: Coarse-to-Fine Prompt Exploration and Selective Trajectory Projection for Diverse Text-to-Image Generation",
+   "summary": "Reinforcement learning-based post-training can improve human preference alignment in text-to-image models but may also concentrate the generation distribution on a narrow set of visual modes. While diversity-aware rewards aim to mitigate this issue, rewards computed from sampled images provide limited learning signals for visual modes that are rarely explored by the current policy. To address this limitation, we propose Coarse-to-Fine GRPO (C2F-GRPO), which expands exploration by replacing selected phrases in the original coarse prompts with more specific descriptions. C2F-GRPO selectively tra",
+   "url": "https://arxiv.org/abs/2612.17983",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "m3",
+    "rl"
+   ],
+   "matched": [
+    "grpo",
+    "image generation",
+    "reinforcement learning",
+    "text-to-image"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+   "summary": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far from the student's own failed attempt. We propose MinCPSD, which turns the black-box teacher into a trajectory-level diagnostician. Reading a failed student chain, the teacher locates where reasoning de",
+   "url": "https://arxiv.org/abs/2612.17933",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m3",
+    "m5",
+    "rs",
+    "v1"
+   ],
+   "matched": [
+    "contrastive",
+    "distillation",
+    "fine-tuning",
+    "reasoning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "R$^2$EC: A Reasoning-centric Referring Expression Comprehension Benchmark with Progressive Reasoning Agent",
+   "summary": "Referring Expression Comprehension (REC) aims to detect visual targets by the given images and corresponding natural language expressions. Despite recent advances in vision-language models, existing REC benchmarks cover limited reasoning scenarios and impose restrictive task settings, typically assuming that each expression maps to a unique object. To address these limitations, we introduce R$^2$EC, a reasoning-centric benchmark for open-world REC. R$^2$EC features three key advancements: (1) diverse reasoning scenarios including forged sample reasoning, artistic and sports understanding, visu",
+   "url": "https://arxiv.org/abs/2612.17905",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m4",
+    "mm",
+    "rs",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "reasoning",
+    "vision-language"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings",
+   "summary": "Multimodal learning has advanced medical image segmentation by leveraging textual descriptions to provide semantic context beyond image appearance. Vision-language segmentation models typically require aligned text-image-mask triplets with costly pixel-level annotations, creating an opportunity for text-guided paired generation from limited data. Existing text-guided generative models synthesize aligned text-image pairs but not aligned pixel-level masks, while text-to-image generators remain difficult to adapt when aligned triplets are scarce. Moreover, existing approaches are not designed to ",
+   "url": "https://arxiv.org/abs/2612.17833",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "mm",
+    "v1"
+   ],
+   "matched": [
+    "multimodal",
+    "segmentation",
+    "text-to-image",
+    "vision-language"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces",
+   "summary": "Phase-field models resolve crack propagation, branching and merging through a crack driving force, but their coupled, nonlinear formulation is costly for high-throughput study. We fine-tune Walrus, a 1.3-billion-parameter vision transformer pretrained on fluid-physics partial differential equations, as an autoregressive surrogate for phase-field fracture, and so reduce the rollout error substantially relative to training the same architecture from scratch. Supplying the thermodynamic crack driving force, the strain-energy history, alongside the damage field makes the predicted spatiotemporal t",
+   "url": "https://arxiv.org/abs/2612.17808",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m3",
+    "v1"
+   ],
+   "matched": [
+    "fine-tuning",
+    "transformer",
+    "vision transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+   "summary": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedu",
+   "url": "https://arxiv.org/abs/2612.17776",
+   "date": "2026-12-10",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m1",
+    "m5",
+    "p6"
+   ],
+   "matched": [
+    "attention",
+    "kv cache",
+    "recurrent",
+    "serving"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+   "summary": "Reinforcement learning (RL) offers a promising approach to post-training diffusion-based generalist robot policies through interaction. However, exploration spans a high-dimensional space across denoising steps, action chunks, and task episodes, making useful behavioral variations difficult to discover. Guided by an inference-time study of pretrained policies, we propose PACE-GRPO (Persistent Action perturbations for Concentrated Exploration), a GRPO-based framework that structures exploration along three dimensions. Output-space perturbation injects noise into the final action output while ke",
+   "url": "https://arxiv.org/abs/2612.17766",
+   "date": "2026-12-10",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "g1",
+    "m3",
+    "m5",
+    "rl"
+   ],
+   "matched": [
+    "diffusion",
+    "grpo",
+    "inference",
+    "reinforcement learning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
+   "summary": "The release of Luxical introduced general-purpose lexical-dense text embedding models lightweight enough to run on commodity CPUs. Luxical showed that the flexibility of pretrained embeddings can be paired with the speed of lexical bag-of-ngrams models, and that distillation can transfer the semantic priors from large transformer embedding models to students operating on dramatically different featurizations of text. With Luxical 2.0 we upgrade the Luxical approach along three distinct axes -- software, architecture, and training -- and release a new open-weights model, Luxical-Two, generalize",
+   "url": "https://arxiv.org/abs/2612.17639",
+   "date": "2026-12-10",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "h1",
+    "m1",
+    "m5",
+    "p3"
+   ],
+   "matched": [
+    "distillation",
+    "embedding",
+    "transformer"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+   "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the ",
+   "url": "https://arxiv.org/abs/2612.17319",
+   "date": "2026-12-10",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m3",
+    "m5",
+    "rl",
+    "rs"
+   ],
+   "matched": [
+    "distillation",
+    "grpo",
+    "reasoning",
+    "reinforcement learning"
+   ],
+   "score": 8.0
+  },
+  {
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines con",
+   "url": "https://arxiv.org/abs/2612.18985",
+   "date": "2026-12-11",
+   "sources": [
+    "HF Daily Papers",
+    "arXiv"
+   ],
+   "upvotes": 36,
+   "lab": false,
+   "modules": [
+    "v1",
+    "vd"
+   ],
+   "matched": [
+    "clip",
+    "world model"
+   ],
+   "score": 7.6
+  },
+  {
+   "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+   "summary": "Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning learns only from reference responses, not from the errors a compressed model makes in its own generations. On-policy self-distillation (OPSD) supervises these generations with a teacher that sees all visual tokens, but its targets can depend on evidence the student no longer has, which can teach the student to hallucinate. We present ResiSight, an OPSD framework that adapts one decoder across visual-",
+   "url": "https://arxiv.org/abs/2612.16368",
+   "date": "2026-12-09",
+   "upvotes": 12,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m3",
+    "m5",
+    "mm"
+   ],
+   "matched": [
+    "distillation",
+    "fine-tuning",
+    "vision-language"
+   ],
+   "score": 7.2
+  },
+  {
+   "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+   "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, overlooking differences among necessary, redundant, and erroneous API calls. We introduce AnyTool-Agent, a two-stage framework that leverages API specifications and sandbox execution to address these chal",
+   "url": "https://arxiv.org/abs/2612.12533",
+   "date": "2026-12-07",
+   "upvotes": 6,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m3",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "grpo",
+    "tool use"
+   ],
+   "score": 6.6
+  },
+  {
+   "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+   "summary": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a typed, deterministic grader without an LLM judge (99.0% agreement with human review on 300 audited answe",
+   "url": "https://arxiv.org/abs/2612.16826",
+   "date": "2026-12-09",
+   "upvotes": 2,
+   "sources": [
+    "HF Daily Papers"
+   ],
+   "modules": [
+    "m4",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "benchmark",
+    "evaluation"
+   ],
+   "score": 6.2
+  },
+  {
+   "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+   "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual s",
+   "url": "https://arxiv.org/abs/2612.19034",
+   "date": "2026-12-11",
+   "sources": [
+    "arXiv"
+   ],
+   "modules": [
+    "m5",
+    "mm",
+    "rs"
+   ],
+   "matched": [
+    "inference",
+    "reasoning",
+    "vision-language"
+   ],
+   "score": 6.0
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "summary": "",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "2026-12-10",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "a1"
+   ],
+   "matched": [
+    "speech",
+    "speech recognition"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "BAIR at CDC 2026",
+   "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. .cdc { font-size: 0.95rem; text-align: left; } .cdc [hidden] { display: none !important; } .cdc p, .cdc ul, .cdc",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "BAIR"
+   ],
+   "modules": [
+    "ag",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "multi-agent"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with inc",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "BAIR"
+   ],
+   "modules": [
+    "in",
+    "m2"
+   ],
+   "matched": [
+    "scaling law",
+    "superposition"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+   "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
+   "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+   "date": "2026-12-08",
+   "lab": true,
+   "sources": [
+    "NVIDIA Technical Blog"
+   ],
+   "modules": [
+    "m5",
+    "sy"
+   ],
+   "matched": [
+    "agent",
+    "serving"
+   ],
+   "score": 7.0
+  },
+  {
+   "title": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "url": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [
+    "a1"
+   ],
+   "matched": [
+    "voice"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Accurate, robust transcription for real-world audio",
+   "summary": "",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "date": "2026-12-10",
+   "lab": true,
+   "sources": [
+    "Google DeepMind"
+   ],
+   "modules": [
+    "a1"
+   ],
+   "matched": [
+    "audio"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "m5"
+   ],
+   "matched": [
+    "inference"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "summary": "",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "date": "2026-12-09",
+   "lab": true,
+   "sources": [
+    "Hugging Face"
+   ],
+   "modules": [
+    "sy"
+   ],
+   "matched": [
+    "agent"
+   ],
+   "score": 5.0
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "Is insurance the answer?",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "date": "2026-12-14",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "date": "2026-12-11",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "date": "2026-12-11",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "date": "2026-12-10",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "date": "2026-12-10",
+   "lab": true,
+   "sources": [
+    "OpenAI"
+   ],
+   "modules": [],
+   "matched": [],
+   "score": 3.0
+  }
+ ]
+}
