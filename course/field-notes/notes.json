@@ -1,5 +1,25 @@
 [
   {
+    "id": "illusion-of-progress-one-bit-benchmark-overfit",
+    "date": "2026-12-11",
+    "kind": "paper",
+    "title": "Illusion of Progress: one bit of feedback per round is enough to overfit a fixed benchmark",
+    "summary": "Reported: the authors repeatedly select model candidates using only one bit of feedback per round (does the candidate beat the current model on the benchmark). On a random-label Transformer task, benchmark accuracy rises from 48.93 to 57.13 percent in eight rounds while independent test accuracy stays near chance. They report the same pattern on five text and two tabular tasks with random changes and on five text tasks with an LLM agent making the changes. Showing the agent public test scores widened the public-private gap by 2.60 to 8.51 points on four of five tasks. Preprint.",
+    "why": "Contamination (m4-3) is not only leaked test data: any loop that keeps whatever scores higher on a fixed benchmark overfits it, even through a single yes-or-no signal. It argues for held-out sets you rarely touch and for the rigor in m4-6, and for agents that tune against evals (m4-7).",
+    "eli5": "If you only keep the drawings the teacher likes best and redo them 8 times, you get good at that teacher's taste, not at drawing.",
+    "lessons": [
+      "m4-3",
+      "m4-6",
+      "m4-7"
+    ],
+    "sources": [
+      {
+        "title": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark (Gniewkowski et al., 2026)",
+        "url": "https://arxiv.org/abs/2612.18423"
+      }
+    ]
+  },
+  {
     "id": "commitment-tuning-reasoning-without-rationales",
     "date": "2026-12-04",
     "kind": "paper",
